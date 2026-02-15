@@ -1,0 +1,10 @@
+// Configuration
+export const config = {
+  SUPABASE_URL: "",
+  SUPABASE_ANON_KEY: "",
+  YOUTUBE_API_KEY: "", 
+  
+  // Credentials for auto-login
+  USER_EMAIL: "", // REPLACE WITH YOUR EMAIL
+  USER_PASSWORD: "" // REPLACE WITH YOUR PASSWORD
+};
